@@ -4,17 +4,16 @@ LLM inference and on-device systems. M.S. AI @ Northeastern, SWE intern @ Tiiny 
 
 [cassieliang.com](https://www.cassieliang.com) · [LinkedIn](https://www.linkedin.com/in/yue-liang-195960384/) · [Email](mailto:liangyue3666@gmail.com)
 
-- [1Day](https://apps.apple.com/us/app/1-day/id6794565199) — on-device video diary ([site](https://1day.liangyue.site))
+## Systems & Open Source
 
-## Daily tools
+- **[vllm-omni](https://github.com/vllm-project/vllm-omni)** — merged fix for post-completion AR cache retention ([#9771](https://github.com/vllm-project/vllm-omni/pull/9771)); RFC on MiniMax-H3 valid-KV prefix slicing for SageAttention 2.x ([#8372](https://github.com/vllm-project/vllm-omni/issues/8372)); Wan-Animate-2 14B integration & lossless offloading ([#11400](https://github.com/vllm-project/vllm-omni/issues/11400))
+- **[Utter](https://github.com/cassieliang6709/utter)** ([inference stack & eval](https://github.com/cassieliang6709/voxt-polish)) — on-device macOS voice dictation with fine-tuned Qwen3-0.6B, embedded C++20 `libllama`, and `ngram-simple` speculative decoding; cuts key-release-to-text median latency from 1.31s to 0.44s on M1 Pro
+- **[ascend-addrmsnorm-qwen3](https://github.com/cassieliang6709/ascend-addrmsnorm-qwen3)** — fused Qwen3 `AddRmsNorm + RMSNorm` kernel in Ascend C for Ascend 910B (zero scalar sync via `Brcb`, software prefetch, 512B GM alignment)
+- **[mini-vllm](https://github.com/cassieliang6709/mini-vllm)** — fork of `nano-vllm` adding mixed decode/chunked-prefill batching, an OpenAI-compatible SSE streaming server, CPU invariant tests, and an ablation benchmark
 
-Little things I built and use on my Mac every day:
+## Projects & Daily Tools
 
-- [OpenThock](https://github.com/cassieliang6709/OpenThock) — open-source mechanical keyboard sounds for macOS, per-key press & release
-- [Utter](https://github.com/cassieliang6709/utter) — on-device voice dictation that cleans up as you speak with a local LLM ([model & eval](https://github.com/cassieliang6709/voxt-polish))
-- [raycast-ecdict](https://github.com/cassieliang6709/raycast-ecdict) — offline English–Chinese lookup in Raycast with one-click Anki flashcards
-- [OpenTranscript](https://github.com/cassieliang6709/open-transcript) — local-first video transcript workbench for YouTube and Bilibili
-- [Tabspace](https://chromewebstore.google.com/detail/tabspace/pigfllmaggabolcjieedkilhpdfcddai) — local-first Chrome workspace for tabs and bookmarks
-
-Other Mac utilities on my setup:
-[Raycast](https://www.raycast.com) · [Ice](https://github.com/jordanbaird/Ice) · [KeyClu](https://sergii.tatarenkov.name/apps/keyclu/) · [Mos](https://mos.caldis.me) · [LinearMouse](https://linearmouse.org) · [Rectangle](https://rectangleapp.com) · [CleanShot X](https://cleanshot.com) · [Open Island](https://github.com/Octane0411/open-vibe-island) · [KeyboardCleanTool](https://folivora.ai/keyboardcleantool)
+- **[1Day](https://apps.apple.com/us/app/1-day/id6794565199)** ([repo](https://github.com/cassieliang6709/1day-ios) · [site](https://1day.liangyue.site)) — on-device iOS video diary that turns daily clips into collaborative short films
+- **[OpenThock](https://github.com/cassieliang6709/OpenThock)** — open-source mechanical keyboard sounds for macOS, per-key press & release
+- **[OpenTranscript](https://github.com/cassieliang6709/open-transcript)** — local-first video transcript workbench for YouTube and Bilibili
+- **[Tabspace](https://chromewebstore.google.com/detail/tabspace/pigfllmaggabolcjieedkilhpdfcddai)** — local-first Chrome workspace for tabs and bookmarks
