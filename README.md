@@ -8,7 +8,7 @@ LLM inference and on-device systems. M.S. AI @ Northeastern, SWE intern @ Tiiny 
 
 - **[vllm-omni](https://github.com/vllm-project/vllm-omni)** — merged fix for post-completion AR cache retention ([#9771](https://github.com/vllm-project/vllm-omni/pull/9771)); RFC on MiniMax-H3 valid-KV prefix slicing for SageAttention 2.x ([#8372](https://github.com/vllm-project/vllm-omni/issues/8372)); Wan-Animate-2 14B integration & lossless offloading ([#11400](https://github.com/vllm-project/vllm-omni/issues/11400))
 - **[Utter](https://github.com/cassieliang6709/utter)** ([inference stack & eval](https://github.com/cassieliang6709/voxt-polish)) — on-device macOS voice dictation with fine-tuned Qwen3-0.6B, embedded C++20 `libllama`, and `ngram-simple` speculative decoding; cuts key-release-to-text median latency from 1.31s to 0.44s on M1 Pro
-- **[ascend-addrmsnorm-qwen3](https://github.com/cassieliang6709/ascend-addrmsnorm-qwen3)** — fused Qwen3 `AddRmsNorm + RMSNorm` kernel in Ascend C for Ascend 910B (zero scalar sync via `Brcb`, software prefetch, 512B GM alignment)
+- **[ascend-addrmsnorm-qwen3](https://github.com/cassieliang6709/ascend-addrmsnorm-qwen3)** — 2026 Shanghai Ascend Operator Hackathon solutions in Ascend C on Ascend 910B (4 kernels + theory 100/100: Softmax 3/51, QuantBatchMatmulV3Pertoken 4/57 with 34× degenerate-dim fix, AddLora `__mix__(1,2)` dual-cube fusion 4.77×, AddRmsNormQwen3 9/67 with tied #1 case 11)
 - **[mini-vllm](https://github.com/cassieliang6709/mini-vllm)** — fork of `nano-vllm` adding mixed decode/chunked-prefill batching, an OpenAI-compatible SSE streaming server, CPU invariant tests, and an ablation benchmark
 
 ## Projects & Daily Tools
