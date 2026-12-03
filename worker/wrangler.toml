@@ -1,0 +1,14 @@
+name = "cassie-profile-pulse"
+main = "src/index.mjs"
+compatibility_date = "2026-05-01"
+
+routes = [
+  { pattern = "pulse.cassieliang.com", custom_domain = true }
+]
+
+[[kv_namespaces]]
+binding = "PROFILE_STATS"
+id = "2a28a07dd6204ef2853e17fcb75fd2eb"
+
+[vars]
+PROFILE_URL = "https://github.com/cassieliang6709"
