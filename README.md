@@ -1,8 +1,8 @@
 # Liang Yue
 
-LLM inference and on-device systems. M.S. AI @ Northeastern, SWE intern @ Tiiny AI.
+LLM inference and on-device systems. M.S. AI @ Northeastern, B.S. Accounting @ Shanghai University of Finance and Economics (SUFE). SWE intern @ Tiiny AI.
 
-[cassieliang.com](https://www.cassieliang.com) · [LinkedIn](https://www.linkedin.com/in/yue-liang-195960384/) · [Email](mailto:liangyue3666@gmail.com)
+[cassieliang.com](https://www.cassieliang.com) · [LinkedIn](https://www.linkedin.com/in/yue-liang-195960384/) · [Hugging Face](https://huggingface.co/liangyue36) · [Email](mailto:liangyue3666@gmail.com)
 
 <p>
   <picture>
@@ -23,7 +23,7 @@ LLM inference and on-device systems. M.S. AI @ Northeastern, SWE intern @ Tiiny 
 - **[vllm-omni](https://github.com/vllm-project/vllm-omni)** — merged fix for post-completion AR cache retention ([#9771](https://github.com/vllm-project/vllm-omni/pull/9771))
 - **[FlashInfer](https://github.com/flashinfer-ai/flashinfer)** — merged `AutoTuner.rank_tactics` tactic-pool coverage fix ([#10197](https://github.com/flashinfer-ai/flashinfer/pull/10197))
 - **[Utter](https://utter.cassieliang.com)** ([app](https://github.com/cassieliang6709/utter) · [inference stack & eval](https://github.com/cassieliang6709/voxt-polish)) — on-device macOS voice dictation with fine-tuned Qwen3-0.6B, embedded C++20 `libllama`, and `ngram-simple` speculative decoding; cuts key-release-to-text median latency from 1.31s to 0.44s on M1 Pro
-- **[ascend-addrmsnorm-qwen3](https://github.com/cassieliang6709/ascend-addrmsnorm-qwen3)** — 2026 Shanghai Ascend Operator Hackathon solutions in Ascend C on Ascend 910B (4 kernels + theory 100/100: Softmax 3/51, QuantBatchMatmulV3Pertoken 4/57 with 34× degenerate-dim fix, AddLora `__mix__(1,2)` dual-cube fusion 4.77×, AddRmsNormQwen3 9/67 with tied #1 case 11)
+- **[ascend-addrmsnorm-qwen3](https://github.com/cassieliang6709/ascend-addrmsnorm-qwen3)** — Rank 2 at the 2026 Shanghai Ascend Operator Hackathon with Ascend C kernels on Ascend 910B
 - **[mini-vllm](https://github.com/cassieliang6709/mini-vllm)** — fork of `nano-vllm` adding mixed decode/chunked-prefill batching, an OpenAI-compatible SSE streaming server, CPU invariant tests, and an ablation benchmark
 
 ## Projects & Daily Tools
