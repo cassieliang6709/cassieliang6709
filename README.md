@@ -22,6 +22,7 @@ LLM inference and on-device systems. M.S. AI @ Northeastern, B.S. Accounting @ S
 
 - **[vllm-omni](https://github.com/vllm-project/vllm-omni)** — merged fix for post-completion AR cache retention ([#9771](https://github.com/vllm-project/vllm-omni/pull/9771))
 - **[FlashInfer](https://github.com/flashinfer-ai/flashinfer)** — merged `AutoTuner.rank_tactics` tactic-pool coverage fix ([#10197](https://github.com/flashinfer-ai/flashinfer/pull/10197))
+- **[RL-Kernel](https://github.com/RL-Align/RL-Kernel)** — merged Qwen4-35B-A3B CUDA kernels: interleaved partial mRoPE ([#928](https://github.com/RL-Align/RL-Kernel/pull/928)), QSA NVFP4 K/V round-trip ([#929](https://github.com/RL-Align/RL-Kernel/pull/929)), and QSA top-512 block selection ([#948](https://github.com/RL-Align/RL-Kernel/pull/948))
 - **[Utter](https://utter.cassieliang.com)** ([app](https://github.com/cassieliang6709/utter) · [inference stack & eval](https://github.com/cassieliang6709/voxt-polish)) — on-device macOS voice dictation with fine-tuned Qwen3-0.6B, embedded C++20 `libllama`, and `ngram-simple` speculative decoding; cuts key-release-to-text median latency from 1.31s to 0.44s on M1 Pro
 - **[ascend-addrmsnorm-qwen3](https://github.com/cassieliang6709/ascend-addrmsnorm-qwen3)** — Rank 2 at the 2026 Shanghai Ascend Operator Hackathon with Ascend C kernels on Ascend 910B
 - **[mini-vllm](https://github.com/cassieliang6709/mini-vllm)** — fork of `nano-vllm` adding mixed decode/chunked-prefill batching, an OpenAI-compatible SSE streaming server, CPU invariant tests, and an ablation benchmark
